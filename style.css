@@ -1,0 +1,98 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ===== LAYOUT ===== */
+body {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #ffe6f2, #f5e1ff);
+  color: #4a004a;
+}
+
+.sidebar {
+  width: 240px;
+  background: #ffc1e3;
+  color: #4a004a;
+  padding: 1.5rem;
+  box-shadow: 2px 0 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  height: 100vh;
+}
+
+.sidebar h2 {
+  text-align: center;
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+}
+
+.sidebar nav a {
+  display: block;
+  color: #4a004a;
+  text-decoration: none;
+  padding: 0.7rem 1rem;
+  border-radius: 10px;
+  margin-bottom: 0.5rem;
+  transition: 0.3s;
+  font-weight: 600;
+}
+
+.sidebar nav a:hover,
+.sidebar nav a.ativo {
+  background: #ff99cc;
+  color: #fff;
+}
+
+.content {
+  margin-left: 260px;
+  padding: 2rem;
+  width: calc(100% - 260px);
+}
+
+/* ===== SEÇÕES ===== */
+.section {
+  display: none;
+  animation: fadeIn 0.5s ease;
+}
+
+.section.ativo {
+  display: block;
+}
+
+.section h1 {
+  text-align: center;
+  color: #800080;
+  margin-bottom: 1rem;
+}
+
+.card {
+  background: #fff0f8;
+  border: 2px solid #f8c8ec;
+  border-radius: 20px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 8px rgba(255,192,203,0.3);
+}
+
+.card h2 {
+  color: #cc0099;
+  margin-bottom: 0.8rem;
+}
+
+ul {
+  margin-left: 1.5rem;
+}
+
+p, li {
+  line-height: 1.6;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}

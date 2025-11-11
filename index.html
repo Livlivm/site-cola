@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estudo Encantado</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- MENU LATERAL -->
+  <aside class="sidebar">
+    <h2>Estudo Encantado</h2>
+    <nav>
+      <a href="#introducao" class="ativo">Introdução</a>
+      <a href="#matematica">Matemática</a>
+      <a href="#quimica">Química</a>
+      <a href="#filosofia">Filosofia</a>
+      <a href="#simulados">Simulados</a>
+      <a href="#gabarito">Gabarito</a>
+    </nav>
+  </aside>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="content">
+
+    <section id="introducao" class="section ativo">
+      <h1>✨ Bem-vindo ao seu cantinho de estudos ✨</h1>
+      <p>
+        Aqui você encontra resumos simples e organizados sobre Matemática, Química e Filosofia.  
+        Tudo feito com carinho para facilitar seus estudos e te preparar para o ENEM 💕  
+        Clique nas matérias no menu para começar!
+      </p>
+    </section>
+
+    <!-- MATEMÁTICA -->
+    <section id="matematica" class="section">
+      <h1>Matemática</h1>
+
+      <div class="card">
+        <h2>Probabilidade</h2>
+        <p>A probabilidade mostra a chance de um evento acontecer.</p>
+        <p><strong>Fórmula:</strong> P(E) = casos favoráveis ÷ casos possíveis.</p>
+        <p><em>Exemplo:</em> Ao lançar um dado, a chance de sair o número 3 é 1/6.</p>
+      </div>
+
+      <div class="card">
+        <h2>Análise Combinatória</h2>
+        <p>Usada para contar possibilidades sem precisar listar todas.</p>
+        <ul>
+          <li><strong>Permutação:</strong> Pₙ = n!</li>
+          <li><strong>Arranjo:</strong> Aₙ,ₚ = n! / (n - p)!</li>
+          <li><strong>Combinação:</strong> Cₙ,ₚ = n! / [p! × (n - p)!]</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- QUÍMICA -->
+    <section id="quimica" class="section">
+      <h1> Química</h1>
+
+      <div class="card">
+        <h2>Lei de Henry</h2>
+        <p>
+          Diz que a quantidade de gás dissolvido em um líquido depende da pressão do gás sobre ele.
+          <br><strong>Fórmula:</strong> C = k × P
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Cálculo de NOX</h2>
+        <p>O NOX mostra quantos elétrons o átomo ganha ou perde.</p>
+        <ul>
+          <li>Substância simples: NOX = 0</li>
+          <li>Hidrogênio: +1</li>
+          <li>Oxigênio: -2</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Oxidante e Redutor</h2>
+        <p>
+          - Agente <strong>oxidante</strong>: recebe elétrons.<br>
+          - Agente <strong>redutor</strong>: doa elétrons.
+        </p>
+      </div>
+    </section>
+
+    <!-- FILOSOFIA -->
+    <section id="filosofia" class="section">
+      <h1>Filosofia</h1>
+
+      <div class="card">
+        <h2>Freud</h2>
+        <p>
+          Freud criou a psicanálise e estudou o inconsciente.  
+          A mente tem três partes: id (desejos), ego (razão) e superego (valores).
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Fenomenologia</h2>
+        <p>
+          Estuda as experiências e percepções humanas.  
+          Quer entender o que sentimos e como enxergamos o mundo.
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Feminismo</h2>
+        <p>
+          Movimento que busca igualdade entre homens e mulheres.  
+          Luta por direitos, respeito e justiça social.
+        </p>
+      </div>
+    </section>
+
+    <!-- SIMULADOS -->
+    <section id="simulados" class="section">
+      <h1> Simulados ENEM</h1>
+
+      <div class="card">
+        <h2>Matemática</h2>
+        <p>1. A probabilidade de sair um número par em um dado é:</p>
+        <ul>
+          <li>(A) 1/2</li><li>(B) 1/3</li><li>(C) 1/6</li><li>(D) 2/3</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Química</h2>
+        <p>2. Segundo a Lei de Henry, ao aumentar a pressão sobre um gás:</p>
+        <ul>
+          <li>(A) diminui sua solubilidade</li>
+          <li>(B) aumenta sua solubilidade</li>
+          <li>(C) não muda</li>
+          <li>(D) evapora mais rápido</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Filosofia</h2>
+        <p>3. Para Freud, o “ego” representa:</p>
+        <ul>
+          <li>(A) Os desejos</li>
+          <li>(B) A razão</li>
+          <li>(C) Os valores morais</li>
+          <li>(D) O inconsciente</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- GABARITO -->
+    <section id="gabarito" class="section">
+      <h1> Gabarito</h1>
+      <div class="card">
+        <p>1️⃣ Matemática → <strong>A</strong></p>
+        <p>2️⃣ Química → <strong>B</strong></p>
+        <p>3️⃣ Filosofia → <strong>B</strong></p>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const links = document.querySelectorAll('.sidebar nav a');
+    const sections = document.querySelectorAll('.section');
+
+    links.forEach(link => {
+      link.addEventListener('click', e => {
+        e.preventDefault();
+        links.forEach(l => l.classList.remove('ativo'));
+        link.classList.add('ativo');
+        const id = link.getAttribute('href').substring(1);
+        sections.forEach(sec => sec.classList.remove('ativo'));
+        document.getElementById(id).classList.add('ativo');
+      });
+    });
+  </script>
+
+</body>
+</html>
+
